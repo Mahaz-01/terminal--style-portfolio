@@ -1,0 +1,15 @@
+.sound-toggle {
+  background: rgba(0, 255, 65, 0.1);
+  border: 1px solid var(--text-primary);
+  color: var(--text-primary);
+  padding: 8px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 18px;
+  transition: all 0.3s ease;
+}
+
+.sound-toggle:hover {
+  background: rgba(0, 255, 65, 0.2);
+  box-shadow: 0 0 15px var(--glow-primary);
+}

@@ -1,0 +1,96 @@
+Mahaz Asif
++923455321965 | rajasunny9299@gmail.com | linkedin | github
+Technical Skills
+Languages: JavaScript, Python, ColdFusion, HTML/CSS, SQL
+Frameworks & Libraries: Node.js , React, Next.js, Flask, pandas, NumPy, TensorFlow, Matplotlib, Scikit-Learn
+Databases & Cloud: PostgreSQL, MySQL, MSSQL, MongoDB, Firebase, AWS, Vercel
+Tools & Technologies: Git, Docker, VS Code, Power BI, n8n, GoHighLevel, Postman, REST APIs, CI/CD
+Experience
+Full Stack Developer April 2025 – Present
+Onwave Group Remote
+• Collaborated within a development team to maintain and enhance a large-scale CRM platform serving multiple
+clients, addressing both backend and full-stack feature requirements.
+• Developed and maintained backend modules in ColdFusion, optimizing data processing, API integrations, and
+system reliability.
+• Built and deployed Node.js services for scheduled tasks, workflow automation, and API integrations, contributing
+to backend modernization initiatives.
+• Led the gradual migration of legacy ColdFusion functionalities to Node.js, ensuring compatibility and smooth
+transition of business logic.
+• Resolved bugs, implemented UI improvements, and optimized data flow to enhance system performance and user
+experience across the CRM.
+• Collaborated with cross-functional teams in an agile environment to deliver timely product updates and
+client-specific enhancements.
+Associate Software Engineer October 2024 – April 2025
+ThreeUp Tech Islamabad
+• Developed and maintained backend APIs using Node.js (Express.js) to support scalable web applications and
+internal tools.
+• Built and optimized server-side rendered applications with Next.js, improving performance, SEO, and user
+experience.
+• Designed and managed PostgreSQL schemas, implemented efficient queries, and ensured data integrity across
+multiple services.
+• Automated workflows and integrations using n8n, Zapier, and GoHighLevel, reducing manual operations and
+improving process efficiency.
+• Integrated analytics and marketing tools such as Google Ads and Google Tag Manager for campaign tracking
+and performance insights.
+Fellow Software Engineer July 2024 – Sep 2024
+Headstarters.ai Remote
+• Developed full-stack web applications by integrating Python (Flask/Django) backends with React.js
+frontends, enhancing performance and usability.
+• Applied Natural Language Processing (NLP) techniques for sentiment analysis and text classification to
+derive actionable insights from textual data.
+• Built and deployed AI-powered applications, optimizing model inference and deployment workflows for
+scalability and efficiency.
+• Collaborated in AI hackathons, contributing to innovative solutions and teamwork in fast-paced development
+environments.
+Machine Learning Intern Aug. 2023 – Nov. 2023
+HA Technologies Blue Area, Islamabad
+• Performed data preprocessing and feature engineering using Pandas and NumPy to improve model
+accuracy and performance.
+• Developed and trained predictive models using TensorFlow and Scikit-learn to solve real-world business
+problems.
+• Optimized model deployment pipelines to enhance inference speed and resource efficiency in production
+environments.
+• Utilized Git for version control and participated in code reviews, ensuring clean, maintainable, and collaborative
+development practices.
+Projects
+Malware Threat Haunting | Python, Flask,Machine Learning, Malware Analysis Dec 2023 – April 2024
+• Designed and developed a dual-pronged cybersecurity strategy
+• Leveraged Python and machine learning to detect and classify known malware
+• Implemented Yara rules to proactively defend against emerging zero-day threats
+• Used Flask for the front-end interface to monitor and manage threats
+Sharke.ai MVP – Workflow Automation System | n8n, Redis, Claude API, Xano March 2025 – May 2025
+• Built production-ready n8n workflows for an AI-native grant platform, including real-time and batch processing
+coordination.
+• Achieved 85%+ cache hit rate by implementing multi-layer intelligent caching with Redis and context-aware
+invalidation.
+• Reduced Claude API costs by 60% through prompt deduplication, response caching, and smart batching
+techniques.
+• Integrated workflows with Xano and Retool, enabling dynamic data sync, automated scoring, and semantic grant
+discovery.
+Pantry Tracker Web Application | Next.js, React, Firebase, Material UI, Vercel July 2024 – Aug 2024
+• Developed a responsive pantry management app using Next.js and Material UI, enabling users to efficiently track
+and manage inventory.
+• Implemented a Firebase backend for secure real-time data synchronization and integrated image uploads via camera
+or browser.
+• Utilized the GPT Vision API for intelligent image classification before storing data in Firebase.
+• Added search and filter features for quick item retrieval and deployed to Vercel with CI/CD for automated updates.
+Intelligent Chatbot Web Application | Python, OpenAI, AWS EC2, React Aug 2024 – Sep 2024
+• Collaborated in a team to design and develop a basic chatbot with hard-coded responses.
+• Enhanced the chatbot’s functionality by integrating OpenAI’s model for intelligent user interaction.
+• Deployed the chatbot as a web application on AWS EC2 servers for scalability and reliability.
+• Implemented response generation using Large Language Models (LLMs) via the AWS Bedrock API for enhanced
+user engagement.
+• Integrated multi-language support to cater to a diverse customer base.
+• Added user authentication to personalize the chat experience.
+Education
+Bahria University Islamabad, Pakistan
+Bachelor in Computer Science Aug. 2020 – Aug 2024
+Govt. Model Scnce College Muzaffarabad, AJK
+Higher Secondary School July. 2018 – July 2020
+Fauji Foundation Model School Muzaffarabad, AJK
+Secondary School Mar. 2016 – Mar 2018
+Certifications
+• Python for Data Science, AI & Development — Coursera (May 23)
+• AWS Cloud Developing — AWS Academy (Sep 23)
+• AWS Cloud Architecting — AWS Academy (Dec 23)
+• Software Engineer — HackerRank (Jul 24)
